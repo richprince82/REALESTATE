@@ -1,0 +1,12 @@
+{
+  "phase": "postkill",
+  "results": [
+    {
+      "step": "Residences empty state after kill",
+      "ok": true,
+      "detail": "demo data gone"
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": []
+}

@@ -1,0 +1,60 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Secure custom-claims check — the ONLY gate for admin access.
+    // Admin claims are set server-side by the onUserCreate trigger and
+    // transferAdmin callable. Never trust client-side flags.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    // Own-inquiry check: a signed-in user may read inquiries sent from
+    // their own email address (used by the Account page's inquiry history).
+    function isOwnInquiry() {
+      return request.auth != null && request.auth.token.email == resource.data.email;
+    }
+
+    // ---- houses ----
+    // Public browse: anyone can read. Writes: admins only (via dashboard CRUD).
+    match /houses/{houseId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ---- visits ----
+    // Any visitor may record a page view (anonymous or signed-in).
+    // Only admins may read/aggregate.
+    match /visits/{visitId} {
+      allow create: if true;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // ---- inquiries ----
+    // Anyone can submit a contact / book-a-visit inquiry.
+    // Readable by admins or by the signed-in user who owns the email.
+    match /inquiries/{inquiryId} {
+      allow create: if true;
+      allow read: if isAdmin() || isOwnInquiry();
+      allow update, delete: if isAdmin();
+    }
+
+    // ---- chatLogs ----
+    // Written only by the chatbot Cloud Function (Admin SDK bypasses rules).
+    // Readable by admins.
+    match /chatLogs/{chatId} {
+      allow read, update, delete: if isAdmin();
+    }
+
+    // ---- settings ----
+    // The /settings/app doc's demoModeEnabled is public-ish (read) so the
+    // client can show a subtle "demo portfolio" badge. All writes are admin-only.
+    match /settings/app {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /settings/{document} {
+      allow read, write: if isAdmin();
+    }
+  }
+}

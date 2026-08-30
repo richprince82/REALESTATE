@@ -1,0 +1,58 @@
+{
+  "phase": "seeded",
+  "results": [
+    {
+      "step": "Seeded residences grid",
+      "ok": true,
+      "detail": "8 cards"
+    },
+    {
+      "step": "No curated empty state",
+      "ok": true,
+      "detail": "grid replaced empty state"
+    },
+    {
+      "step": "Bedrooms filter works",
+      "ok": true,
+      "detail": "3+ filter shows 8 (of 8)"
+    },
+    {
+      "step": "Status filter works",
+      "ok": true,
+      "detail": "available filter shows 8"
+    },
+    {
+      "step": "House detail renders",
+      "ok": true,
+      "detail": "detail sections present"
+    },
+    {
+      "step": "Map on detail",
+      "ok": true,
+      "detail": "leaflet map mounted"
+    },
+    {
+      "step": "Book a visit success",
+      "ok": true,
+      "detail": "confirmation panel shown"
+    },
+    {
+      "step": "Neighborhoods map with markers",
+      "ok": true,
+      "detail": "8 markers"
+    },
+    {
+      "step": "Area cards",
+      "ok": true,
+      "detail": "area cards with counts present"
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": [
+    "GET https://a.tile.openstreetmap.org/10/195/411.png — net::ERR_ABORTED",
+    "GET https://c.tile.openstreetmap.org/10/194/411.png — net::ERR_ABORTED",
+    "GET https://b.tile.openstreetmap.org/10/194/410.png — net::ERR_ABORTED",
+    "GET https://c.tile.openstreetmap.org/10/192/410.png — net::ERR_ABORTED",
+    "GET https://a.tile.openstreetmap.org/10/193/410.png — net::ERR_ABORTED"
+  ]
+}

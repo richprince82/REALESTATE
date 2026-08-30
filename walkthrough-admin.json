@@ -1,0 +1,42 @@
+{
+  "results": [
+    {
+      "step": "Admin route shows sign-in",
+      "ok": true,
+      "detail": "login form present for anonymous users"
+    },
+    {
+      "step": "Admin dashboard reached (custom claims)",
+      "ok": true,
+      "detail": "overview visible"
+    },
+    {
+      "step": "Dashboard shows stats",
+      "ok": true,
+      "detail": "stat cards rendered"
+    },
+    {
+      "step": "Dashboard shows seed notice",
+      "ok": true,
+      "detail": "demo mode indicator present"
+    },
+    {
+      "step": "Settings tab has seed + kill + transfer",
+      "ok": true,
+      "detail": "all three tools present"
+    },
+    {
+      "step": "Seed demo data executed",
+      "ok": true,
+      "detail": "Seeded 8 demo houses, 40 sample visits and 3 sample inquiries"
+    },
+    {
+      "step": "Overview lists seeded data",
+      "ok": true,
+      "detail": "visits=40 available=6"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+  ]
+}

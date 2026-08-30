@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "step": "Admin signed in for kill test",
+      "ok": true,
+      "detail": "dashboard reached"
+    },
+    {
+      "step": "Kill confirm dialog appears",
+      "ok": true,
+      "detail": "two-step confirmation required"
+    },
+    {
+      "step": "Kill executed",
+      "ok": true,
+      "detail": "Killed demo data: 8 houses, 40 visits, 3 inquiries, 0 chat logs. Demo mode is now OFF."
+    },
+    {
+      "step": "Demo mode OFF indicator",
+      "ok": true,
+      "detail": "settings indicator flipped"
+    }
+  ],
+  "consoleErrors": []
+}

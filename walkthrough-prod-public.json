@@ -1,0 +1,58 @@
+{
+  "phase": "public",
+  "base": "https://realesatate-e6c23.web.app",
+  "results": [
+    {
+      "step": "Home renders hero",
+      "ok": true,
+      "detail": "hero text check"
+    },
+    {
+      "step": "Navbar has 4 public links",
+      "ok": true,
+      "detail": "nav: Residences, Neighborhoods, About, Contact, Sign in"
+    },
+    {
+      "step": "Residences empty state",
+      "ok": true,
+      "detail": "empty-state text present"
+    },
+    {
+      "step": "Residences filters present",
+      "ok": true,
+      "detail": "filter bar present"
+    },
+    {
+      "step": "Neighborhoods page",
+      "ok": true,
+      "detail": "heading + map area check"
+    },
+    {
+      "step": "About page",
+      "ok": true,
+      "detail": "about hero present"
+    },
+    {
+      "step": "Contact form success state",
+      "ok": true,
+      "detail": "success panel shown (real Firestore write)"
+    },
+    {
+      "step": "404 page",
+      "ok": true,
+      "detail": "404 text present"
+    },
+    {
+      "step": "Chatbot opens",
+      "ok": true,
+      "detail": "widget header visible"
+    },
+    {
+      "step": "Chatbot suggestions",
+      "ok": true,
+      "detail": "suggestion chips present"
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": []
+}

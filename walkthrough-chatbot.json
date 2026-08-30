@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "step": "Chatbot opens",
+      "ok": true,
+      "detail": "widget visible"
+    },
+    {
+      "step": "Q1 \"Are there any houses available?\" answered",
+      "ok": true,
+      "detail": "Yes, we have several exquisite properties available:\n\n*   **Coastal Modern Villa** in Malibu, CA, priced at $8,900,000.\n*   **The Solstice P"
+    },
+    {
+      "step": "Q2 \"Tell me about homes in Beverly Hills\" answered",
+      "ok": true,
+      "detail": "Certainly! We have The Glass Pavilion in Beverly Hills, CA. This stunning home is priced at $12,500,000 and features 5 bedrooms, 6 bathrooms"
+    },
+    {
+      "step": "Q3 \"What is the most affordable listing?\" answered",
+      "ok": true,
+      "detail": "The most affordable listing currently available is the Desert Oasis Estate in Scottsdale, AZ, priced at $4,200,000. It features 4 bedrooms, "
+    },
+    {
+      "step": "Data grounded for \"Are there any houses available\"",
+      "ok": true,
+      "detail": "facts found: Glass Pavilion, Solstice, Villa, Estate, Beverly Hills, Malibu, $, available"
+    },
+    {
+      "step": "Data grounded for \"Tell me about homes in Beverly\"",
+      "ok": true,
+      "detail": "facts found: Glass Pavilion, Beverly Hills, $, bedroom"
+    },
+    {
+      "step": "Data grounded for \"What is the most affordable li\"",
+      "ok": true,
+      "detail": "facts found: Estate, $, bedroom, available"
+    },
+    {
+      "step": "At least 2 of 3 answers grounded in real listings",
+      "ok": true,
+      "detail": "3/3 grounded"
+    }
+  ],
+  "consoleErrors": []
+}
